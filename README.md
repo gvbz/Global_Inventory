@@ -66,7 +66,7 @@ Each saved character with its item count and last update. **Remove** deletes a c
 
 ### Import from Virindi Global Inventory
 
-1. Open `VGI_Import.html` (in the plugin folder) in a browser. It works offline and the database isn't sent anywhere.
+1. Download `VGI_Import.html` from the latest release and open it in a browser. It works offline and the database isn't sent anywhere.
 2. Choose the database, for example `VirindiPlugins\VirindiGlobalInventory\_Conquest.db`, and save the file it makes.
 3. Move the file to `Saved\ClientPlugins\Profiles\global_inventory\Library\Import`.
 4. Open Characters and click **Import**.
